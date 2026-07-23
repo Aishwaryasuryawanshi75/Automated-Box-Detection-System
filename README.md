@@ -1,4 +1,3 @@
-# Automated-Box-Detection-System
 # AI-Based Box Detection and Counting System
 
 Real-time industrial box detection powered by **YOLOv8**, **FastAPI**, **Next.js**, and **Firebase Firestore**.
